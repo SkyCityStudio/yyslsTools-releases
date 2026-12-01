@@ -11,5 +11,8 @@
     "sound/"
   ],
   "manifest": "https://raw.githubusercontent.com/SkyCityStudio/yyslsTools-releases/main/manifest.json",
-  "baseUrl": "https://github.com/SkyCityStudio/yyslsTools-releases/releases/download/v1.2.1/"
+  "baseUrl": "https://github.com/SkyCityStudio/yyslsTools-releases/releases/download/v1.2.1/",
+  "manifestUrl": "https://github.com/SkyCityStudio/yyslsTools-releases/releases/latest/download/manifest.json",
+  "bootstrapUrl": "https://github.com/SkyCityStudio/yyslsTools-releases/releases/latest/download/version.json",
+  "mirrorManifest": "https://raw.githubusercontent.com/SkyCityStudio/yyslsTools-releases/main/manifest.json"
 }
