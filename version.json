@@ -3,16 +3,13 @@
   "version": "1.2.1",
   "tag": "v1.2.1",
   "channel": "stable",
-  "releasedAt": "2026-12-01T02:11:21Z",
-  "fileCount": 25428,
-  "totalSize": 915981561,
   "layout": "loose-assets",
+  "releasedAt": "2026-12-01T02:14:45Z",
+  "fileCount": 76,
+  "totalSize": 713048182,
+  "excludedDirs": [
+    "sound/"
+  ],
   "manifest": "https://raw.githubusercontent.com/SkyCityStudio/yyslsTools-releases/main/manifest.json",
-  "baseUrl": "https://github.com/SkyCityStudio/yyslsTools-releases/releases/download/v1.2.1/",
-  "assets": {
-    "core": {
-      "tag": "v1.2.1",
-      "baseUrl": "https://github.com/SkyCityStudio/yyslsTools-releases/releases/download/v1.2.1/"
-    }
-  }
+  "baseUrl": "https://github.com/SkyCityStudio/yyslsTools-releases/releases/download/v1.2.1/"
 }
