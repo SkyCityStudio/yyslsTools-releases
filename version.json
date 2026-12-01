@@ -4,8 +4,8 @@
   "tag": "v1.2.1",
   "channel": "stable",
   "layout": "loose-assets",
-  "releasedAt": "2026-12-01T02:14:45Z",
-  "fileCount": 76,
+  "releasedAt": "2026-12-01T02:16:38Z",
+  "fileCount": 75,
   "totalSize": 713048182,
   "excludedDirs": [
     "sound/"
