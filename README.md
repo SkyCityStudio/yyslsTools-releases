@@ -26,6 +26,15 @@ Assets/Agent/macro_炸鱼/session.json ->  Assets__Agent__macro__u70b8_u9c7c__se
 
 > 请以 `manifest.json` 中的 `a` 字段为准，不要自行推导。
 
+每个资产的 **`label` 字段保存原始相对路径**（支持中文与 `/`），Release 页面即按真实目录结构展示；`name` 才是实际下载地址的组成部分。两者对照关系如下：
+
+| name（URL 实际使用） | label（页面展示） |
+| --- | --- |
+| `libs__chess__pikafish.exe` | `libs/chess/pikafish.exe` |
+| `macros___u5237_u6728_u5934_u00201.0_u0020_u7248_u672c_uFF08_u4ec5_u9650_u56fd_u9645_u670d_uFF09.json` | `macros/刷木头 1.0 版本（仅限国际服）.json` |
+
+> 注意：`label` 仅用于展示，**不能**用于拼接下载地址。
+
 ## 增量更新流程（客户端）
 
 1. 拉取 `version.json`，与本地版本比对，相同则结束。
